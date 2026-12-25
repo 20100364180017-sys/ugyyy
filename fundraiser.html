@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Fundraiser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+    <a class="brand" href="index.html"><img src="images/p.png" alt=""><span>BRIDGE THE GAP</span></a>
+    <nav><a href="index.html">Home</a><a href="causes.html">Causes</a><a href="solution.html">Solutions</a><a class="active" href="fundraiser.html">Fundraiser</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<section class="hero"><div class="hero-inner"><h1>Support Equal Education</h1><p>Your contribution can help provide learning resources.</p></div></section>
+<section class="page-content donation-layout">
+    <div class="donation-copy">
+        <h2>Every Contribution Counts</h2>
+        <p>Many children lack quality education because of limited resources. Donations will help provide supplies, technology, and better learning spaces. Every contribution helps students learn and thrive.</p>
+        <img class="fundraiser-image" src="images/mo.jpg" alt="A hand placing money into a donation box">
+    </div>
+    <form class="donation-box" onsubmit="alert('Thank you for your support!'); return false;">
+        <h2>Choose a Donation</h2>
+        <div class="amount-options">
+            <label><input type="radio" name="amount" required><span>Nu. 100</span></label>
+            <label><input type="radio" name="amount"><span>Nu. 200</span></label>
+            <label><input type="radio" name="amount"><span>Nu. 500</span></label>
+            <label><input type="radio" name="amount"><span>Nu. 1,000</span></label>
+            <label><input type="radio" name="amount"><span>Nu. 5,000</span></label>
+            <label><input type="radio" name="amount"><span>Other</span></label>
+        </div>
+        <label class="field">Your Name<input type="text" required></label>
+        <label class="field">Email<input type="email" required></label>
+        <label class="field">Reference Number<input type="text" required></label>
+        <button class="btn" type="submit">Donate Now</button>
+    </form>
+</section>
+<section class="page-content">
+    <h2>How Your Donation Will Help</h2>
+    <div class="fundraiser-card-grid">
+        <div class="card">
+            <h3>📚 Learning Materials</h3>
+            <p>Provide books, uniforms, bags, and other essential supplies so students can take part in class and complete their work.</p>
+        </div>
+        <div class="card">
+            <h3>💻 Technology Access</h3>
+            <p>Give students access to shared computers, internet, and digital tools for lessons and research.</p>
+        </div>
+        <div class="card">
+            <h3>🏫 School Support</h3>
+            <p>Improve learning spaces and support programs that help students stay connected to school and keep learning.</p>
+        </div>
+    </div>
+</section>
+<footer><p>© 2026 Bridge the Gap | Education for Everyone</p></footer>
+</body>
+</html>
